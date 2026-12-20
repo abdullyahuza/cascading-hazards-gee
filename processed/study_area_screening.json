@@ -1,0 +1,250 @@
+{
+  "bangladesh_cha_landslides": {
+    "total_points": 730,
+    "jun2017_event_points": 286,
+    "jun2017_exact_13_15": 279,
+    "date_typos_fixed": 14,
+    "trigger_typos_fixed": 5,
+    "by_district": {
+      "Cox's Bazar": 124,
+      "Bandarban": 118,
+      "Khagrachari": 87,
+      "Rangamati": 193,
+      "Chittagong": 208
+    },
+    "jun2017_by_district": {
+      "Bandarban": 91,
+      "Khagrachari": 7,
+      "Rangamati": 160,
+      "Chittagong": 28
+    },
+    "by_fail_type": {
+      "Flow": 230,
+      "Slide": 285,
+      "Complex": 34,
+      "Unrecognized": 77,
+      "Fall": 87,
+      "Topple": 17
+    },
+    "by_trigger": {
+      "Rainfall": 389,
+      "(Unspecified)": 228,
+      "Rainfall and Hill Cutting": 95,
+      "Rainfall and Road Cut": 9,
+      "Rainfall and Farming Activities at the Top": 2,
+      "Hill Cutting": 1,
+      "Rainfall and Farming on the Slope": 1,
+      "Rainfall and Construction Activities": 1,
+      "Raifall": 1,
+      "Rainfall and hill Cutting": 1
+    },
+    "by_year": {
+      "(Unspecified)": 11,
+      "1990": 3,
+      "2000": 2,
+      "2001": 2,
+      "2002": 1,
+      "2003": 1,
+      "2004": 10,
+      "2005": 8,
+      "2006": 4,
+      "2007": 50,
+      "2008": 10,
+      "2009": 2,
+      "2010": 64,
+      "2011": 11,
+      "2012": 6,
+      "2013": 30,
+      "2014": 52,
+      "2015": 69,
+      "2016": 26,
+      "2017": 368
+    },
+    "district_bboxes_wgs84": {
+      "Cox's Bazar": [
+        91.97758,
+        20.870397,
+        92.292793,
+        21.438563
+      ],
+      "Bandarban": [
+        92.208635,
+        21.550014,
+        92.538984,
+        22.233597
+      ],
+      "Khagrachari": [
+        91.755856,
+        22.775345,
+        92.038517,
+        23.620253
+      ],
+      "Rangamati": [
+        91.983841,
+        22.197968,
+        92.535188,
+        23.670312
+      ],
+      "Chittagong": [
+        91.578441,
+        22.345194,
+        92.125491,
+        22.831927
+      ]
+    },
+    "overall_bbox_wgs84": [
+      91.578441,
+      20.870397,
+      92.538984,
+      23.670312
+    ]
+  },
+  "bangladesh_flood_reference": {
+    "barc_total_records": 4440,
+    "barc_cha_flood_categories": {
+      "Not Flood Prone": 111,
+      "Severe Tidal Surge": 43,
+      "Moderate Flash Flooding": 62
+    },
+    "barc_cha_by_district": {
+      "Rangamati": {
+        "Not Flood Prone": 41,
+        "Moderate Flash Flooding": 2
+      },
+      "Khagrachhari": {
+        "Not Flood Prone": 7,
+        "Moderate Flash Flooding": 2
+      },
+      "Chittagong": {
+        "Severe Tidal Surge": 18,
+        "Not Flood Prone": 30,
+        "Moderate Flash Flooding": 36
+      },
+      "Bandarban": {
+        "Not Flood Prone": 7,
+        "Moderate Flash Flooding": 4
+      },
+      "Cox'S Bazar": {
+        "Severe Tidal Surge": 25,
+        "Not Flood Prone": 26,
+        "Moderate Flash Flooding": 18
+      }
+    },
+    "unosat_may_jun_2017": {
+      "ST_20170530_chittagong_SatelliteDetectedWaterAndSaturatedWetSoil.shp": {
+        "polygons": 29524,
+        "bbox_wgs84": [
+          89.4496,
+          21.2168,
+          92.1074,
+          22.6467
+        ]
+      },
+      "TX_20170601_CoxsBazar_SatelliteDetectedWaterAndSaturatedWetSoil.shp": {
+        "polygons": 17782,
+        "bbox_wgs84": [
+          91.8552,
+          21.3697,
+          92.2176,
+          21.7778
+        ]
+      }
+    }
+  },
+  "malaysia_screening": {
+    "eos_rs_dec2021_total_polygons": 6778,
+    "eos_rs_dec2021_bbox_wgs84": [
+      100.8913,
+      1.8153,
+      103.4754,
+      6.4048
+    ],
+    "eos_rs_dec2021_by_candidate": {
+      "Hulu Langat / Langat Basin (Selangor)": 977,
+      "Batang Kali / Ulu Selangor (Selangor)": 37,
+      "Cameron Highlands (Pahang)": 0,
+      "Gunung Jerai / Yan (Kedah)": 0
+    },
+    "glide_total_records": 59,
+    "glide_hydro_records": 50,
+    "glide_by_event_type": {
+      "fire": 1,
+      "flood": 40,
+      "land slide": 4,
+      "epidemic": 4,
+      "earthquake": 1,
+      "tsunami": 1,
+      "severe local storm": 2,
+      "slide": 1,
+      "tropical cyclone": 3,
+      "tech. disaster": 2
+    },
+    "glide_coupled_landslide_flood_events": [
+      {
+        "glidenumber": "LS-2025-000165-MYS",
+        "event_code": "LS",
+        "event_name": "land slide",
+        "date": "2025-09-13",
+        "location": "Sabah state",
+        "lat": 5.4204043,
+        "lon": 116.7967849,
+        "killed": "0",
+        "affected": "0",
+        "mentions_coupled_landslide_flood": true,
+        "summary": "Heavy rainfall from 13-15 September triggered flash floods and landslides, impacting the cities of Kota Kinabalu, Papar, and Penampang in Sabah state, northern Borneo Island, Malaysia. These incidents have caused fatalities and damage."
+      },
+      {
+        "glidenumber": "FL-2025-000039-MYS",
+        "event_code": "FL",
+        "event_name": "flood",
+        "date": "2025-03-08",
+        "location": "Beaufort, Membakut, Keningau, Sook, Tenom, and Kemabong. Sabah",
+        "lat": 5.5264766,
+        "lon": 115.6966003,
+        "killed": "0",
+        "affected": "0",
+        "mentions_coupled_landslide_flood": true,
+        "summary": "Severe flooding in Sabah began on 8 March 2025, escalating rapidly due to continuous heavy rainfall. Over the past several days, significant water level rises in major rivers across Tenom, Keningau, and Beaufort have led to widespread flooding. The Padas River (Sungai Padas), the"
+      },
+      {
+        "glidenumber": "FL-2021-000126-MYS",
+        "event_code": "FL",
+        "event_name": "flood",
+        "date": "2021-08-26",
+        "location": "",
+        "lat": 3.11857621678199,
+        "lon": 101.6845703125,
+        "killed": "0",
+        "affected": "0",
+        "mentions_coupled_landslide_flood": true,
+        "summary": "Yan District in Kedah State was faced with a flash flood from the foothill of Mount Jerai (Gunung Jearai). The flash flood happens on Wednesday 18th of August 2021 at 5.30 pm (Local Malaysian Time). The heavy downpour causes a water surge and landslides on Gunung Jerai that later"
+      },
+      {
+        "glidenumber": "FL-2017-000166-MYS",
+        "event_code": "FL",
+        "event_name": "flood",
+        "date": "2017-11-05",
+        "location": "",
+        "lat": 5.40821092859083,
+        "lon": 100.234375,
+        "killed": "0",
+        "affected": "0",
+        "mentions_coupled_landslide_flood": true,
+        "summary": "Heavy rain has been affecting Malaysia over the past few days, causing floods and landslides. According to media, as of 6 November at 6.00 UTC, at least seven people have been killed in the state of Penang (north-western Malaysia) and 5 500 have been evacuated from the states of "
+      },
+      {
+        "glidenumber": "TC-2001-000798-MYS",
+        "event_code": "TC",
+        "event_name": "tropical cyclone",
+        "date": "2001-12-26",
+        "location": "Johor",
+        "lat": 1.9343998,
+        "lon": 103.3587288,
+        "killed": "5",
+        "affected": "7000",
+        "mentions_coupled_landslide_flood": true,
+        "summary": "Tropical Storm \"Vamei\" which developed over South China Sea just southeast of Johor causing strong wind and a disastrous mudslide. More than 7000 people from 5 districts were evacuated when flood hit the state`s low-lying areas."
+      }
+    ]
+  }
+}

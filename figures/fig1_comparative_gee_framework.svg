@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="810" viewBox="0 0 1240 810">
+<rect width="1240" height="810" fill="#ffffff"/>
+<text x="620.00" y="34.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="17.5" fill="#0f172a" font-weight="700" text-anchor="middle">Comparative Google Earth Engine (GEE) Framework for Rainfall-Induced Landslides &amp; Cascading Floods</text>
+<text x="620.00" y="55.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">Malaysia (Hulu Langat / Langat Basin, Dec 2021) vs. Bangladesh (Chattogram-Rangamati-Bandarban CHA Corridor, Jun 2017)</text>
+<rect x="28.00" y="74.00" width="336.00" height="30.00" rx="5.0" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.10"/>
+<text x="196.00" y="94.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11.5" fill="#0369a1" font-weight="700" text-anchor="middle">Open Earth-Observation Inputs (GEE + Local)</text>
+<rect x="408.00" y="74.00" width="424.00" height="30.00" rx="5.0" fill="#fef3c7" stroke="#d97706" stroke-width="1.10"/>
+<text x="620.00" y="94.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11.5" fill="#92400e" font-weight="700" text-anchor="middle">Comparative GEE Pipeline (Stages 1-6)</text>
+<rect x="876.00" y="74.00" width="336.00" height="30.00" rx="5.0" fill="#dcfce7" stroke="#16a34a" stroke-width="1.10"/>
+<text x="1044.00" y="94.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11.5" fill="#15803d" font-weight="700" text-anchor="middle">Outputs, Validation &amp; Research Objectives</text>
+<rect x="28.00" y="122.00" width="336.00" height="92.00" rx="6.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.20"/>
+<rect x="28.00" y="122.00" width="6.00" height="92.00" rx="2.0" fill="#0ea5e9"/>
+<text x="46.00" y="147.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#0f172a" font-weight="700">Stage 1 Inputs</text>
+<text x="46.00" y="170.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">CHIRPS Daily (0.05 deg) &amp;</text>
+<text x="46.00" y="187.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">GPM IMERG v07 (30-min, 0.1 deg)</text>
+<rect x="408.00" y="122.00" width="424.00" height="92.00" rx="6.0" fill="#fffbeb" stroke="#0ea5e9" stroke-width="1.80"/>
+<text x="620.00" y="148.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#0f172a" font-weight="700" text-anchor="middle">Stage 1: Rainfall Conditioning</text>
+<text x="620.00" y="172.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">Event total, peak 24h/72h intensity,</text>
+<text x="620.00" y="189.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">7/14/30-day antecedent rain &amp; R_norm</text>
+<rect x="876.00" y="122.00" width="336.00" height="92.00" rx="6.0" fill="#f0fdf4" stroke="#86efac" stroke-width="1.20"/>
+<text x="892.00" y="146.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">Rainfall intensity &amp; antecedent</text>
+<text x="892.00" y="162.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">conditioning layers + basin stats</text>
+<rect x="892.00" y="180.00" width="202.80" height="22.00" rx="11.0" fill="#0ea5e9" fill-opacity="0.14" stroke="#0ea5e9" stroke-width="0.70"/>
+<text x="993.40" y="195.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.8" fill="#0ea5e9" font-weight="700" text-anchor="middle">RO1  |  Transferable As-Is</text>
+<line x1="364.00" y1="168.00" x2="400.75" y2="168.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="406.00,168.00 399.00,171.15 399.00,164.85" fill="#334155"/>
+<line x1="832.00" y1="168.00" x2="868.75" y2="168.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="874.00,168.00 867.00,171.15 867.00,164.85" fill="#334155"/>
+<line x1="620.00" y1="214.00" x2="620.00" y2="224.75" stroke="#334155" stroke-width="1.80"/>
+<polygon points="620.00,230.00 616.85,223.00 623.15,223.00" fill="#334155"/>
+<rect x="28.00" y="232.00" width="336.00" height="92.00" rx="6.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.20"/>
+<rect x="28.00" y="232.00" width="6.00" height="92.00" rx="2.0" fill="#f59e0b"/>
+<text x="46.00" y="257.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#0f172a" font-weight="700">Stage 2 Inputs</text>
+<text x="46.00" y="280.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Copernicus GLO-30 DEM, Sentinel-2</text>
+<text x="46.00" y="297.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">NDVI/NDMI, ESA WorldCover, Inv.</text>
+<rect x="408.00" y="232.00" width="424.00" height="92.00" rx="6.0" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.80"/>
+<text x="620.00" y="258.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#0f172a" font-weight="700" text-anchor="middle">Stage 2: Landslide Susceptibility</text>
+<text x="620.00" y="282.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">Tier A: Slope-gated SPI MCI baseline;</text>
+<text x="620.00" y="299.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">Tier B: Random Forest + 70/30 AUC-ROC</text>
+<rect x="876.00" y="232.00" width="336.00" height="92.00" rx="6.0" fill="#f0fdf4" stroke="#86efac" stroke-width="1.20"/>
+<text x="892.00" y="256.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">Two-tier susceptibility maps &amp;</text>
+<text x="892.00" y="272.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">AUC-ROC validation (0.85-0.89 RF)</text>
+<rect x="892.00" y="290.00" width="216.40" height="22.00" rx="11.0" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-width="0.70"/>
+<text x="1000.20" y="305.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.8" fill="#f59e0b" font-weight="700" text-anchor="middle">RO1  |  RF Local Calibration</text>
+<line x1="364.00" y1="278.00" x2="400.75" y2="278.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="406.00,278.00 399.00,281.15 399.00,274.85" fill="#334155"/>
+<line x1="832.00" y1="278.00" x2="868.75" y2="278.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="874.00,278.00 867.00,281.15 867.00,274.85" fill="#334155"/>
+<line x1="620.00" y1="324.00" x2="620.00" y2="334.75" stroke="#334155" stroke-width="1.80"/>
+<polygon points="620.00,340.00 616.85,333.00 623.15,333.00" fill="#334155"/>
+<rect x="28.00" y="342.00" width="336.00" height="92.00" rx="6.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.20"/>
+<rect x="28.00" y="342.00" width="6.00" height="92.00" rx="2.0" fill="#14b8a6"/>
+<text x="46.00" y="367.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#0f172a" font-weight="700">Stage 3 Inputs</text>
+<text x="46.00" y="390.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">MERIT Hydro (upa, dir, hnd) &amp;</text>
+<text x="46.00" y="407.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">WWF HydroBASINS (L9 / L10)</text>
+<rect x="408.00" y="342.00" width="424.00" height="92.00" rx="6.0" fill="#fffbeb" stroke="#14b8a6" stroke-width="1.80"/>
+<text x="620.00" y="368.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#0f172a" font-weight="700" text-anchor="middle">Stage 3: Drainage Connectivity</text>
+<text x="620.00" y="392.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">Perennial channel distance, HAND,</text>
+<text x="620.00" y="409.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">Borselli IC proxy &amp; composite C_norm</text>
+<rect x="876.00" y="342.00" width="336.00" height="92.00" rx="6.0" fill="#f0fdf4" stroke="#86efac" stroke-width="1.20"/>
+<text x="892.00" y="366.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">Hillslope-to-channel connectivity</text>
+<text x="892.00" y="382.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">layers &amp; sub-basin units</text>
+<rect x="892.00" y="400.00" width="202.80" height="22.00" rx="11.0" fill="#14b8a6" fill-opacity="0.14" stroke="#14b8a6" stroke-width="0.70"/>
+<text x="993.40" y="415.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.8" fill="#14b8a6" font-weight="700" text-anchor="middle">RO2  |  Transferable As-Is</text>
+<line x1="364.00" y1="388.00" x2="400.75" y2="388.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="406.00,388.00 399.00,391.15 399.00,384.85" fill="#334155"/>
+<line x1="832.00" y1="388.00" x2="868.75" y2="388.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="874.00,388.00 867.00,391.15 867.00,384.85" fill="#334155"/>
+<line x1="620.00" y1="434.00" x2="620.00" y2="444.75" stroke="#334155" stroke-width="1.80"/>
+<polygon points="620.00,450.00 616.85,443.00 623.15,443.00" fill="#334155"/>
+<rect x="28.00" y="452.00" width="336.00" height="92.00" rx="6.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.20"/>
+<rect x="28.00" y="452.00" width="6.00" height="92.00" rx="2.0" fill="#3b82f6"/>
+<text x="46.00" y="477.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#0f172a" font-weight="700">Stage 4 Inputs</text>
+<text x="46.00" y="500.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Sentinel-1 IW GRD (VH), JRC GSW,</text>
+<text x="46.00" y="517.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">EOS-RS &amp; UNOSAT reference maps</text>
+<rect x="408.00" y="452.00" width="424.00" height="92.00" rx="6.0" fill="#fffbeb" stroke="#3b82f6" stroke-width="1.80"/>
+<text x="620.00" y="478.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#0f172a" font-weight="700" text-anchor="middle">Stage 4: Satellite Flood Extent</text>
+<text x="620.00" y="502.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">Same-orbit dSigma0 + VH water ceiling,</text>
+<text x="620.00" y="519.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">slope &amp; permanent-water masking</text>
+<rect x="876.00" y="452.00" width="336.00" height="92.00" rx="6.0" fill="#f0fdf4" stroke="#86efac" stroke-width="1.20"/>
+<text x="892.00" y="476.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">Flood extent maps + Precision,</text>
+<text x="892.00" y="492.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">Recall, F1, IoU &amp; Kappa metrics</text>
+<rect x="892.00" y="510.00" width="202.80" height="22.00" rx="11.0" fill="#3b82f6" fill-opacity="0.14" stroke="#3b82f6" stroke-width="0.70"/>
+<text x="993.40" y="525.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.8" fill="#3b82f6" font-weight="700" text-anchor="middle">RO1-2  |  Sensor-Sensitive</text>
+<line x1="364.00" y1="498.00" x2="400.75" y2="498.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="406.00,498.00 399.00,501.15 399.00,494.85" fill="#334155"/>
+<line x1="832.00" y1="498.00" x2="868.75" y2="498.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="874.00,498.00 867.00,501.15 867.00,494.85" fill="#334155"/>
+<line x1="620.00" y1="544.00" x2="620.00" y2="554.75" stroke="#334155" stroke-width="1.80"/>
+<polygon points="620.00,560.00 616.85,553.00 623.15,553.00" fill="#334155"/>
+<rect x="28.00" y="562.00" width="336.00" height="92.00" rx="6.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.20"/>
+<rect x="28.00" y="562.00" width="6.00" height="92.00" rx="2.0" fill="#ef4444"/>
+<text x="46.00" y="587.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#0f172a" font-weight="700">Stage 5 Inputs</text>
+<text x="46.00" y="610.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Integrated Stages 1-4 layers +</text>
+<text x="46.00" y="627.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">HydroBASINS sub-catchments</text>
+<rect x="408.00" y="562.00" width="424.00" height="92.00" rx="6.0" fill="#fffbeb" stroke="#ef4444" stroke-width="1.80"/>
+<text x="620.00" y="588.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#0f172a" font-weight="700" text-anchor="middle">Stage 5: Potential Cascading Zones</text>
+<text x="620.00" y="612.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">Continuous CHPI + 5-class PCHZ</text>
+<text x="620.00" y="629.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">(isolated, &lt;=90 m interface, coupled)</text>
+<rect x="876.00" y="562.00" width="336.00" height="92.00" rx="6.0" fill="#f0fdf4" stroke="#86efac" stroke-width="1.20"/>
+<text x="892.00" y="586.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">Cascading-hazard zonation maps &amp;</text>
+<text x="892.00" y="602.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">landslide capture enrichment (5.2-5.4x)</text>
+<rect x="892.00" y="620.00" width="175.60" height="22.00" rx="11.0" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-width="0.70"/>
+<text x="979.80" y="635.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.8" fill="#ef4444" font-weight="700" text-anchor="middle">RO2  |  Core Synthesis</text>
+<line x1="364.00" y1="608.00" x2="400.75" y2="608.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="406.00,608.00 399.00,611.15 399.00,604.85" fill="#334155"/>
+<line x1="832.00" y1="608.00" x2="868.75" y2="608.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="874.00,608.00 867.00,611.15 867.00,604.85" fill="#334155"/>
+<line x1="620.00" y1="654.00" x2="620.00" y2="664.75" stroke="#334155" stroke-width="1.80"/>
+<polygon points="620.00,670.00 616.85,663.00 623.15,663.00" fill="#334155"/>
+<rect x="28.00" y="672.00" width="336.00" height="92.00" rx="6.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.20"/>
+<rect x="28.00" y="672.00" width="6.00" height="92.00" rx="2.0" fill="#8b5cf6"/>
+<text x="46.00" y="697.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#0f172a" font-weight="700">Stage 6 Inputs</text>
+<text x="46.00" y="720.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Malaysia (Hulu Langat, 3,709 km2) vs.</text>
+<text x="46.00" y="737.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#475569">Bangladesh (CHA, 21,914 km2)</text>
+<rect x="408.00" y="672.00" width="424.00" height="92.00" rx="6.0" fill="#fffbeb" stroke="#8b5cf6" stroke-width="1.80"/>
+<text x="620.00" y="698.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#0f172a" font-weight="700" text-anchor="middle">Stage 6: Cross-Country Transferability</text>
+<text x="620.00" y="722.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">2x2 experiment: SHARED_DEFAULT (MCI)</text>
+<text x="620.00" y="739.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#334155" text-anchor="middle">vs. LOCALLY_TUNED (RF + tuned SAR)</text>
+<rect x="876.00" y="672.00" width="336.00" height="92.00" rx="6.0" fill="#f0fdf4" stroke="#86efac" stroke-width="1.20"/>
+<text x="892.00" y="696.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">Comparative transferability matrix,</text>
+<text x="892.00" y="712.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.3" fill="#14532d" font-weight="700">v1-v2 ablation &amp; open GEE codebase</text>
+<rect x="892.00" y="730.00" width="196.00" height="22.00" rx="11.0" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-width="0.70"/>
+<text x="990.00" y="745.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.8" fill="#8b5cf6" font-weight="700" text-anchor="middle">RO3  |  Comparative Eval.</text>
+<line x1="364.00" y1="718.00" x2="400.75" y2="718.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="406.00,718.00 399.00,721.15 399.00,714.85" fill="#334155"/>
+<line x1="832.00" y1="718.00" x2="868.75" y2="718.00" stroke="#334155" stroke-width="1.60"/>
+<polygon points="874.00,718.00 867.00,721.15 867.00,714.85" fill="#334155"/>
+<text x="620.00" y="792.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.8" fill="#64748b" font-style="italic" text-anchor="middle">Methodological note: Spatial and hydrological overlap identifies potential cascading-hazard zones and is not treated as proof of direct landslide-induced flooding without independent field evidence.</text>
+</svg>

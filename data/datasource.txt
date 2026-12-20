@@ -1,0 +1,7 @@
+Bangladesh	Flood Hazard, Bangladesh	Peta bahaya banjir - https://data.humdata.org/dataset/bangladesh-hazards?utm_source=chatgpt.com
+
+Bangladesh	Cyclone Amphan Flood, 2020	Raster genangan banjir daripada satelit	- https://data.humdata.org/dataset/cyclone-amphan-flood-detected-water-for-bangladesh-and-india?utm_source=chatgpt.com
+
+Bangladesh	Flood Areas, Central Bangladesh, 2017	Peta genangan Sentinel-1 oleh UNOSAT - https://oasishub.co/dataset/bangladesh-flood-areas-in-central-bangladesh-the-humanitarian-data-exchange?utm_source=chatgpt.com
+
+Bangladesh	Flood Areas, Cox's Bazar, 2017	Peta genangan Sentinel-1 oleh UNOSAT - https://oasishub.co/dataset/bangladesh-flood-areas-in-cox-s-bazar-may-2017-the-humanitarian-data-exchange?utm_source=chatgpt.com

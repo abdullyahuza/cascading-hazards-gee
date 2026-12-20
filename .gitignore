@@ -1,0 +1,20 @@
+# OS / Windows WSL metadata & partial downloads
+*:Zone.Identifier
+*.crdownload
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Temporary / editor files
+*.tmp
+*.swp
+*~
+.vscode/
+.idea/

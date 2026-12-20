@@ -1,0 +1,42 @@
+Rainfall-Induced Landslides and Cascading Floods in Malaysia and Bangladesh
+A Comparative Google Earth Engine-Based Framework
+
+1.	Background 
+Extreme rainfall can trigger several hazards within the same catchment. In steep terrain, prolonged or intense rainfall can increase soil moisture and reduce slope stability, resulting in landslides. The same rainfall event may also increase surface runoff, river discharge and downstream flooding. Where slope failures occur close to rivers or drainage networks, sediment and debris can modify local flow conditions. These processes do not always form a direct causal chain, but they can interact as part of a rainfall-driven cascading hazard system.
+This problem is relevant to both Malaysia and Bangladesh. Malaysia experiences recurrent rainfall-induced slope failures in highland and rapidly developed areas, while southeastern Bangladesh combines monsoonal rainfall, steep terrain and severe flood exposure. Previous Malaysian studies show that antecedent rainfall, terrain, land cover and vegetation are important in landslide occurrence and hazard zonation (Lee et al., 2014; Zulmuji & Mansor, 2025). Recent work has also demonstrated satellite-based flood mapping and Google Earth Engine (GEE) workflows for flood and landslide diagnostics (Mansor et al., 2026; Zareba et al., 2026).
+In Bangladesh, geospatial research has integrated rainfall thresholds, landslide susceptibility and early-warning concepts in Cox's Bazar and Chattogram (Ahmed et al., 2020; Alam et al., 2023). Flood research has likewise shown that Sentinel-1 and GEE can support rapid inundation mapping using open satellite data (Uddin et al., 2025). Together, these studies provide a strong foundation for examining rainfall-induced landslides and floods within one connected analytical framework.
+
+2. Research Problem and Gap
+Landslides and floods are commonly studied as separate hazards. Landslide studies often focus on susceptibility, rainfall thresholds or slope instability, whereas flood studies examine inundation extent, runoff or river discharge. This separation may overlook situations in which the same rainfall episode affects hillslopes, drainage networks and downstream floodplains within a connected catchment.
+The key research challenge is not to assume that every landslide causes a flood. Rather, it is to determine where rainfall-induced slope failure, drainage connectivity and flood occurrence are sufficiently connected in space and time to indicate potential cascading-hazard conditions. A second challenge is data access. Detailed landslide inventories, discharge records and high-resolution local datasets are not consistently available across study areas. The proposed study therefore relies primarily on openly accessible Earth-observation and environmental data processed in GEE.
+The contribution lies in integrating rainfall conditions, slope and environmental susceptibility, drainage connectivity and satellite-observed flood extent, and then testing whether the same workflow can be applied in two contrasting monsoon-affected settings.
+
+3. Aim, Objectives and Research Questions
+Aim: To develop and evaluate a comparative open-data geospatial framework for assessing rainfall-induced landslides and potential cascading flood processes in selected study areas in Malaysia and Bangladesh.
+
+Research Objective	Research Question
+RO1. To assess rainfall, terrain, land-cover and drainage conditions associated with landslide and flood events in Malaysia and Bangladesh.	RQ1. Which rainfall and environmental conditions are associated with landslide and flood events in the selected study areas?
+RO2. To identify potential cascading-hazard zones where landslide-prone slopes, drainage pathways and flood-affected areas intersect.	RQ2. Where do landslide-prone slopes, drainage networks and flood-affected areas intersect?
+RO3. To compare the transferability of the Google Earth Engine-based workflow between Malaysia and Bangladesh.	RQ3. Which workflow components are transferable between both countries, and which require local adjustment?
+
+4. Study Scope and Proposed Study Areas
+The study will use one case area in Malaysia and one in Bangladesh. For Malaysia, Cameron Highlands, Hulu Langat, Batang Kali or another documented landslide-flood catchment will be screened before final selection. The choice will be based on documented historical events, satellite coverage, manageable catchment size and availability of validation information. For Bangladesh, Cox's Bazar or the wider Chattogram region is preferred because of its documented rainfall-induced landslide history and strong availability of prior geospatial studies.
+The project will focus on historical events rather than real-time operational forecasting. It will distinguish between landslide susceptibility, observed flood extent and potential cascading-hazard zones. Spatial overlap will not be presented as proof that a landslide caused a flood unless independent evidence supports such a conclusion.
+
+5. Proposed Research Framework and Methodology
+Google Earth Engine will be the main computational environment. Candidate datasets include Sentinel-1 for floodwater and surface-change detection; Sentinel-2 or Landsat for land cover and vegetation; CHIRPS, GPM or another suitable precipitation product for rainfall; SRTM or Copernicus DEM for elevation and slope; global surface-water products; and open land-cover or built-up datasets. Where available, we will use existing landslide inventories, documented event locations and published hazard information.
+
+
+RO1. To assess rainfall, terrain, land-cover and drainage conditions associated with landslide and flood events in Malaysia and Bangladesh.
+RO2. To identify potential cascading-hazard zones where landslide-prone slopes, drainage pathways and flood-affected areas intersect.
+RO3. To compare the transferability of the Google Earth Engine-based workflow between Malaysia and Bangladesh.
+
+
+Scope
+
+4. Study Scope and Proposed Study Areas
+The study will use one case area in Malaysia and one in Bangladesh. For Malaysia, Cameron Highlands, Hulu Langat, Batang Kali or another documented landslide-flood catchment will be screened before final selection. The choice will be based on documented historical events, satellite coverage, manageable catchment size and availability of validation information. For Bangladesh, Cox's Bazar or the wider Chattogram region is preferred because of its documented rainfall-induced landslide history and strong availability of prior geospatial studies.
+The project will focus on historical events rather than real-time operational forecasting. It will distinguish between landslide susceptibility, observed flood extent and potential cascading-hazard zones. Spatial overlap will not be presented as proof that a landslide caused a flood unless independent evidence supports such a conclusion.
+
+5. Proposed Research Framework and Methodology
+Google Earth Engine will be the main computational environment. Candidate datasets include Sentinel-1 for floodwater and surface-change detection; Sentinel-2 or Landsat for land cover and vegetation; CHIRPS, GPM or another suitable precipitation product for rainfall; SRTM or Copernicus DEM for elevation and slope; global surface-water products; and open land-cover or built-up datasets. Where available, we will use existing landslide inventories, documented event locations and published hazard information.

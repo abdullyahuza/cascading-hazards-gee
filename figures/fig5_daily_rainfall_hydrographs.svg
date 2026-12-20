@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="480" viewBox="0 0 1220 480">
+<rect width="1220" height="480" fill="#ffffff"/>
+<text x="610.00" y="30.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="16.0" fill="#0f172a" font-weight="700" text-anchor="middle">Daily Catchment-Mean CHIRPS Rainfall Hydrographs (30-Day Pre-Conditioning &amp; Event Window)</text>
+<text x="610.00" y="49.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#475569" text-anchor="middle">Contrast between short convective burst in Malaysia (TD 29W, Dec 2021) and double-peak monsoon pre-conditioning in Bangladesh (May-Jun 2017)</text>
+<rect x="26.00" y="68.00" width="574.00" height="392.00" rx="7.0" fill="#fafafa" stroke="#cbd5e1" stroke-width="1.20"/>
+<text x="42.00" y="93.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.2" fill="#0f172a" font-weight="700">(a) Malaysia: Hulu Langat / Langat Basin (Nov-Dec 2021)</text>
+<text x="42.00" y="109.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.5" fill="#64748b">Peak 3-day TD 29W burst: 172.3 mm (16-18 Dec; 69.8 mm on 17 Dec)</text>
+<rect x="448.32" y="134.00" width="97.68" height="244.00" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.80"/>
+<line x1="82.00" y1="378.00" x2="546.00" y2="378.00" stroke="#334155" stroke-width="1.20"/>
+<line x1="82.00" y1="134.00" x2="82.00" y2="378.00" stroke="#334155" stroke-width="1.20"/>
+<line x1="546.00" y1="134.00" x2="546.00" y2="378.00" stroke="#475569" stroke-width="1.00"/>
+<line x1="82.00" y1="378.00" x2="546.00" y2="378.00" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="75.00" y="381.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">0</text>
+<line x1="82.00" y1="333.64" x2="546.00" y2="333.64" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="75.00" y="336.64" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">20</text>
+<line x1="82.00" y1="289.27" x2="546.00" y2="289.27" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="75.00" y="292.27" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">40</text>
+<line x1="82.00" y1="244.91" x2="546.00" y2="244.91" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="75.00" y="247.91" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">60</text>
+<line x1="82.00" y1="200.55" x2="546.00" y2="200.55" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="75.00" y="203.55" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">80</text>
+<line x1="82.00" y1="156.18" x2="546.00" y2="156.18" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="75.00" y="159.18" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">100</text>
+<text x="553.00" y="381.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">0</text>
+<text x="553.00" y="320.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">150</text>
+<text x="553.00" y="259.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">300</text>
+<text x="553.00" y="198.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">450</text>
+<text x="553.00" y="137.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">600</text>
+<text x="82.00" y="126.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" font-weight="700">Daily (mm/d)</text>
+<text x="546.00" y="126.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#475569" font-weight="700" text-anchor="end">Cum. (mm)</text>
+<rect x="83.71" y="326.32" width="8.79" height="51.68" rx="1.0" fill="#60a5fa"/>
+<rect x="95.92" y="362.10" width="8.79" height="15.90" rx="1.0" fill="#60a5fa"/>
+<rect x="108.13" y="338.78" width="8.79" height="39.22" rx="1.0" fill="#60a5fa"/>
+<rect x="120.34" y="355.62" width="8.79" height="22.38" rx="1.0" fill="#60a5fa"/>
+<rect x="132.55" y="339.32" width="8.79" height="38.68" rx="1.0" fill="#60a5fa"/>
+<rect x="144.76" y="333.94" width="8.79" height="44.06" rx="1.0" fill="#60a5fa"/>
+<rect x="156.97" y="338.12" width="8.79" height="39.88" rx="1.0" fill="#60a5fa"/>
+<rect x="169.18" y="369.49" width="8.79" height="8.51" rx="1.0" fill="#60a5fa"/>
+<rect x="181.39" y="331.55" width="8.79" height="46.45" rx="1.0" fill="#60a5fa"/>
+<rect x="193.60" y="318.25" width="8.79" height="59.75" rx="1.0" fill="#60a5fa"/>
+<rect x="205.81" y="335.31" width="8.79" height="42.69" rx="1.0" fill="#60a5fa"/>
+<rect x="218.03" y="359.64" width="8.79" height="18.36" rx="1.0" fill="#60a5fa"/>
+<rect x="230.24" y="327.53" width="8.79" height="50.47" rx="1.0" fill="#60a5fa"/>
+<rect x="242.45" y="339.06" width="8.79" height="38.94" rx="1.0" fill="#60a5fa"/>
+<rect x="266.87" y="362.18" width="8.79" height="15.82" rx="1.0" fill="#60a5fa"/>
+<rect x="279.08" y="328.01" width="8.79" height="49.99" rx="1.0" fill="#60a5fa"/>
+<rect x="291.29" y="351.48" width="8.79" height="26.52" rx="1.0" fill="#60a5fa"/>
+<rect x="303.50" y="374.49" width="8.79" height="3.51" rx="1.0" fill="#60a5fa"/>
+<rect x="315.71" y="347.62" width="8.79" height="30.38" rx="1.0" fill="#60a5fa"/>
+<rect x="327.92" y="362.66" width="8.79" height="15.34" rx="1.0" fill="#60a5fa"/>
+<rect x="352.34" y="357.74" width="8.79" height="20.26" rx="1.0" fill="#60a5fa"/>
+<rect x="364.55" y="377.46" width="8.79" height="0.54" rx="1.0" fill="#60a5fa"/>
+<rect x="376.76" y="298.12" width="8.79" height="79.88" rx="1.0" fill="#60a5fa"/>
+<rect x="388.97" y="370.45" width="8.79" height="7.55" rx="1.0" fill="#60a5fa"/>
+<rect x="401.18" y="357.17" width="8.79" height="20.83" rx="1.0" fill="#60a5fa"/>
+<rect x="413.39" y="372.80" width="8.79" height="5.20" rx="1.0" fill="#60a5fa"/>
+<rect x="425.60" y="376.41" width="8.79" height="1.59" rx="1.0" fill="#60a5fa"/>
+<rect x="437.81" y="334.62" width="8.79" height="43.38" rx="1.0" fill="#60a5fa"/>
+<rect x="450.03" y="276.07" width="8.79" height="101.93" rx="1.0" fill="#dc2626"/>
+<rect x="462.24" y="223.18" width="8.79" height="154.82" rx="1.0" fill="#dc2626"/>
+<rect x="474.45" y="252.50" width="8.79" height="125.50" rx="1.0" fill="#dc2626"/>
+<rect x="486.66" y="371.11" width="8.79" height="6.89" rx="1.0" fill="#dc2626"/>
+<rect x="511.08" y="349.07" width="8.79" height="28.93" rx="1.0" fill="#dc2626"/>
+<rect x="523.29" y="339.26" width="8.79" height="38.74" rx="1.0" fill="#dc2626"/>
+<rect x="535.50" y="376.50" width="8.79" height="1.50" rx="1.0" fill="#dc2626"/>
+<line x1="88.11" y1="368.53" x2="100.32" y2="365.61" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="100.32" y1="365.61" x2="112.53" y2="358.42" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="112.53" y1="358.42" x2="124.74" y2="354.32" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="124.74" y1="354.32" x2="136.95" y2="347.23" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="136.95" y1="347.23" x2="149.16" y2="339.15" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="149.16" y1="339.15" x2="161.37" y2="331.84" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="161.37" y1="331.84" x2="173.58" y2="330.28" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="173.58" y1="330.28" x2="185.79" y2="321.76" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="185.79" y1="321.76" x2="198.00" y2="310.81" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="198.00" y1="310.81" x2="210.21" y2="302.98" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="210.21" y1="302.98" x2="222.42" y2="299.61" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="222.42" y1="299.61" x2="234.63" y2="290.36" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="234.63" y1="290.36" x2="246.84" y2="283.22" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="246.84" y1="283.22" x2="259.05" y2="283.22" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="259.05" y1="283.22" x2="271.26" y2="280.32" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="271.26" y1="280.32" x2="283.47" y2="271.15" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="283.47" y1="271.15" x2="295.68" y2="266.29" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="295.68" y1="266.29" x2="307.89" y2="265.65" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="307.89" y1="265.65" x2="320.11" y2="260.08" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="320.11" y1="260.08" x2="332.32" y2="257.27" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="332.32" y1="257.27" x2="344.53" y2="257.27" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="344.53" y1="257.27" x2="356.74" y2="253.55" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="356.74" y1="253.55" x2="368.95" y2="253.45" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="368.95" y1="253.45" x2="381.16" y2="238.81" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="381.16" y1="238.81" x2="393.37" y2="237.42" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="393.37" y1="237.42" x2="405.58" y2="233.61" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="405.58" y1="233.61" x2="417.79" y2="232.65" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="417.79" y1="232.65" x2="430.00" y2="232.36" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="430.00" y1="232.36" x2="442.21" y2="224.41" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="442.21" y1="224.41" x2="454.42" y2="205.72" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="454.42" y1="205.72" x2="466.63" y2="177.33" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="466.63" y1="177.33" x2="478.84" y2="154.33" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="478.84" y1="154.33" x2="491.05" y2="153.06" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="491.05" y1="153.06" x2="503.26" y2="153.04" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="503.26" y1="153.04" x2="515.47" y2="147.73" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="515.47" y1="147.73" x2="527.68" y2="140.63" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="527.68" y1="140.63" x2="539.89" y2="140.36" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="88.11" y1="378.00" x2="88.11" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="88.11" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">11-16</text>
+<line x1="161.37" y1="378.00" x2="161.37" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="161.37" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">11-22</text>
+<line x1="234.63" y1="378.00" x2="234.63" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="234.63" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">11-28</text>
+<line x1="307.89" y1="378.00" x2="307.89" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="307.89" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">12-04</text>
+<line x1="381.16" y1="378.00" x2="381.16" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="381.16" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">12-10</text>
+<line x1="454.42" y1="378.00" x2="454.42" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="454.42" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">12-16</text>
+<line x1="527.68" y1="378.00" x2="527.68" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="527.68" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">12-22</text>
+<text x="478.63" y="217.18" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.4" fill="#991b1b" font-weight="700" text-anchor="middle">69.8 mm</text>
+<rect x="42.00" y="418.00" width="542.00" height="28.00" rx="4.0" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.90"/>
+<rect x="52.00" y="426.00" width="10.00" height="10.00" rx="2.0" fill="#60a5fa"/>
+<text x="67.00" y="435.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#1e293b">Pre-event daily rain</text>
+<rect x="221.16" y="426.00" width="10.00" height="10.00" rx="2.0" fill="#dc2626"/>
+<text x="236.16" y="435.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#1e293b">Target event window</text>
+<line x1="416.32" y1="431.00" x2="432.32" y2="431.00" stroke="#0f172a" stroke-width="2.00"/>
+<text x="437.32" y="435.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#1e293b">Cumulative (584 mm)</text>
+<rect x="620.00" y="68.00" width="574.00" height="392.00" rx="7.0" fill="#fafafa" stroke="#cbd5e1" stroke-width="1.20"/>
+<text x="636.00" y="93.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.2" fill="#0f172a" font-weight="700">(b) Bangladesh: CHA Corridor (May-Jun 2017)</text>
+<text x="636.00" y="109.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.5" fill="#64748b">Double-peak regime: Cyclone Mora (290.5 mm) -&gt; 12-13 Jun storm (173.6 mm)</text>
+<rect x="1042.32" y="134.00" width="97.68" height="244.00" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.80"/>
+<line x1="676.00" y1="378.00" x2="1140.00" y2="378.00" stroke="#334155" stroke-width="1.20"/>
+<line x1="676.00" y1="134.00" x2="676.00" y2="378.00" stroke="#334155" stroke-width="1.20"/>
+<line x1="1140.00" y1="134.00" x2="1140.00" y2="378.00" stroke="#475569" stroke-width="1.00"/>
+<line x1="676.00" y1="378.00" x2="1140.00" y2="378.00" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="669.00" y="381.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">0</text>
+<line x1="676.00" y1="333.64" x2="1140.00" y2="333.64" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="669.00" y="336.64" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">20</text>
+<line x1="676.00" y1="289.27" x2="1140.00" y2="289.27" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="669.00" y="292.27" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">40</text>
+<line x1="676.00" y1="244.91" x2="1140.00" y2="244.91" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="669.00" y="247.91" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">60</text>
+<line x1="676.00" y1="200.55" x2="1140.00" y2="200.55" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="669.00" y="203.55" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">80</text>
+<line x1="676.00" y1="156.18" x2="1140.00" y2="156.18" stroke="#e2e8f0" stroke-width="0.70"/>
+<text x="669.00" y="159.18" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="9.0" fill="#334155" text-anchor="end">100</text>
+<text x="1147.00" y="381.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">0</text>
+<text x="1147.00" y="320.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">225</text>
+<text x="1147.00" y="259.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">450</text>
+<text x="1147.00" y="198.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">675</text>
+<text x="1147.00" y="137.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#475569">900</text>
+<text x="676.00" y="126.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" font-weight="700">Daily (mm/d)</text>
+<text x="1140.00" y="126.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#475569" font-weight="700" text-anchor="end">Cum. (mm)</text>
+<rect x="689.92" y="371.79" width="8.79" height="6.21" rx="1.0" fill="#fdba74"/>
+<rect x="702.13" y="368.04" width="8.79" height="9.96" rx="1.0" fill="#fdba74"/>
+<rect x="714.34" y="334.52" width="8.79" height="43.48" rx="1.0" fill="#fdba74"/>
+<rect x="726.55" y="349.44" width="8.79" height="28.56" rx="1.0" fill="#fdba74"/>
+<rect x="738.76" y="296.13" width="8.79" height="81.87" rx="1.0" fill="#fdba74"/>
+<rect x="763.18" y="372.71" width="8.79" height="5.29" rx="1.0" fill="#fdba74"/>
+<rect x="787.60" y="376.44" width="8.79" height="1.56" rx="1.0" fill="#fdba74"/>
+<rect x="848.66" y="374.61" width="8.79" height="3.39" rx="1.0" fill="#fdba74"/>
+<rect x="860.87" y="352.06" width="8.79" height="25.94" rx="1.0" fill="#fdba74"/>
+<rect x="873.08" y="343.18" width="8.79" height="34.82" rx="1.0" fill="#fdba74"/>
+<rect x="885.29" y="300.38" width="8.79" height="77.62" rx="1.0" fill="#fdba74"/>
+<rect x="897.50" y="162.82" width="8.79" height="215.18" rx="1.0" fill="#fdba74"/>
+<rect x="909.71" y="317.81" width="8.79" height="60.19" rx="1.0" fill="#fdba74"/>
+<rect x="921.92" y="159.26" width="8.79" height="218.74" rx="1.0" fill="#fdba74"/>
+<rect x="934.13" y="305.27" width="8.79" height="72.73" rx="1.0" fill="#fdba74"/>
+<rect x="946.34" y="356.86" width="8.79" height="21.14" rx="1.0" fill="#fdba74"/>
+<rect x="958.55" y="318.33" width="8.79" height="59.67" rx="1.0" fill="#fdba74"/>
+<rect x="970.76" y="365.95" width="8.79" height="12.05" rx="1.0" fill="#fdba74"/>
+<rect x="982.97" y="374.34" width="8.79" height="3.66" rx="1.0" fill="#fdba74"/>
+<rect x="995.18" y="315.53" width="8.79" height="62.47" rx="1.0" fill="#fdba74"/>
+<rect x="1007.39" y="317.36" width="8.79" height="60.64" rx="1.0" fill="#fdba74"/>
+<rect x="1019.60" y="332.50" width="8.79" height="45.50" rx="1.0" fill="#fdba74"/>
+<rect x="1031.81" y="316.01" width="8.79" height="61.99" rx="1.0" fill="#fdba74"/>
+<rect x="1044.03" y="352.51" width="8.79" height="25.49" rx="1.0" fill="#dc2626"/>
+<rect x="1056.24" y="167.00" width="8.79" height="211.00" rx="1.0" fill="#dc2626"/>
+<rect x="1068.45" y="203.81" width="8.79" height="174.19" rx="1.0" fill="#dc2626"/>
+<rect x="1080.66" y="365.30" width="8.79" height="12.70" rx="1.0" fill="#dc2626"/>
+<rect x="1092.87" y="361.60" width="8.79" height="16.40" rx="1.0" fill="#dc2626"/>
+<rect x="1105.08" y="296.31" width="8.79" height="81.69" rx="1.0" fill="#dc2626"/>
+<rect x="1117.29" y="361.18" width="8.79" height="16.82" rx="1.0" fill="#dc2626"/>
+<rect x="1129.50" y="270.31" width="8.79" height="107.69" rx="1.0" fill="#dc2626"/>
+<line x1="682.11" y1="378.00" x2="694.32" y2="377.24" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="694.32" y1="377.24" x2="706.53" y2="376.02" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="706.53" y1="376.02" x2="718.74" y2="370.71" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="718.74" y1="370.71" x2="730.95" y2="367.22" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="730.95" y1="367.22" x2="743.16" y2="357.21" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="743.16" y1="357.21" x2="755.37" y2="357.21" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="755.37" y1="357.21" x2="767.58" y2="356.56" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="767.58" y1="356.56" x2="779.79" y2="356.56" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="779.79" y1="356.56" x2="792.00" y2="356.37" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="792.00" y1="356.37" x2="804.21" y2="356.37" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="804.21" y1="356.37" x2="816.42" y2="356.37" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="816.42" y1="356.37" x2="828.63" y2="356.37" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="828.63" y1="356.37" x2="840.84" y2="356.37" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="840.84" y1="356.37" x2="853.05" y2="355.96" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="853.05" y1="355.96" x2="865.26" y2="352.78" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="865.26" y1="352.78" x2="877.47" y2="348.53" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="877.47" y1="348.53" x2="889.68" y2="339.04" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="889.68" y1="339.04" x2="901.89" y2="312.74" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="901.89" y1="312.74" x2="914.11" y2="305.39" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="914.11" y1="305.39" x2="926.32" y2="278.65" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="926.32" y1="278.65" x2="938.53" y2="269.76" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="938.53" y1="269.76" x2="950.74" y2="267.18" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="950.74" y1="267.18" x2="962.95" y2="259.89" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="962.95" y1="259.89" x2="975.16" y2="258.41" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="975.16" y1="258.41" x2="987.37" y2="257.97" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="987.37" y1="257.97" x2="999.58" y2="250.33" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="999.58" y1="250.33" x2="1011.79" y2="242.92" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1011.79" y1="242.92" x2="1024.00" y2="237.36" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1024.00" y1="237.36" x2="1036.21" y2="229.78" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1036.21" y1="229.78" x2="1048.42" y2="226.67" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1048.42" y1="226.67" x2="1060.63" y2="200.88" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1060.63" y1="200.88" x2="1072.84" y2="179.59" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1072.84" y1="179.59" x2="1085.05" y2="178.04" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1085.05" y1="178.04" x2="1097.26" y2="176.03" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1097.26" y1="176.03" x2="1109.47" y2="166.05" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1109.47" y1="166.05" x2="1121.68" y2="163.99" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="1121.68" y1="163.99" x2="1133.89" y2="150.83" stroke="#0f172a" stroke-width="1.80"/>
+<line x1="682.11" y1="378.00" x2="682.11" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="682.11" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">05-12</text>
+<line x1="755.37" y1="378.00" x2="755.37" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="755.37" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">05-18</text>
+<line x1="828.63" y1="378.00" x2="828.63" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="828.63" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">05-24</text>
+<line x1="901.89" y1="378.00" x2="901.89" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="901.89" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">05-30</text>
+<line x1="975.16" y1="378.00" x2="975.16" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="975.16" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">06-05</text>
+<line x1="1048.42" y1="378.00" x2="1048.42" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="1048.42" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">06-11</text>
+<line x1="1121.68" y1="378.00" x2="1121.68" y2="382.00" stroke="#475569" stroke-width="1.00"/>
+<text x="1121.68" y="394.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.6" fill="#334155" text-anchor="middle">06-17</text>
+<text x="918.32" y="151.26" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.4" fill="#991b1b" font-weight="700" text-anchor="middle">Mora: 97-99 mm/d</text>
+<text x="1060.63" y="161.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.4" fill="#991b1b" font-weight="700" text-anchor="middle">95.1 mm</text>
+<rect x="636.00" y="418.00" width="542.00" height="28.00" rx="4.0" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.90"/>
+<rect x="646.00" y="426.00" width="10.00" height="10.00" rx="2.0" fill="#fdba74"/>
+<text x="661.00" y="435.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#1e293b">Pre-event daily rain</text>
+<rect x="815.16" y="426.00" width="10.00" height="10.00" rx="2.0" fill="#dc2626"/>
+<text x="830.16" y="435.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#1e293b">Target event window</text>
+<line x1="1010.32" y1="431.00" x2="1026.32" y2="431.00" stroke="#0f172a" stroke-width="2.00"/>
+<text x="1031.32" y="435.00" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8.8" fill="#1e293b">Cumulative (838 mm)</text>
+</svg>
