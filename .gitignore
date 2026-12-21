@@ -18,3 +18,6 @@ venv/
 *~
 .vscode/
 .idea/
+
+# Generated manuscript Word document
+Comparative_GEE_Cascading_Hazards_Manuscript.docx
