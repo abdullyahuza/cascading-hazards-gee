@@ -19,5 +19,6 @@ venv/
 .vscode/
 .idea/
 
-# Generated manuscript Word document
+# Local manuscript drafts, notes & Word documents
+docs/
 Comparative_GEE_Cascading_Hazards_Manuscript.docx
